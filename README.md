@@ -1,1 +1,0 @@
-# ecomerce-wish-list-screen
